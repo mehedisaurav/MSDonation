@@ -1,0 +1,25 @@
+# Claude Code personal files
+CLAUDE.local.md
+.claude/settings.local.json
+
+# .NET
+bin/
+obj/
+artifacts/
+*.user
+.vs/
+TestResults/
+
+# Angular / Node
+node_modules/
+.angular/
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# Secrets (use dotnet user-secrets)
+.env
+.env.*
+*.pfx
+secrets.json
